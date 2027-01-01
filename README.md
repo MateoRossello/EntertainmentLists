@@ -1,6 +1,6 @@
 # EntertainmentLists
 
-Project - General Solution for Performing CRUD Operations on User Lists Derived from Database Data
+General solution for performing CRUD operations on user lists derived from database data
 
 ## Features
 
@@ -24,34 +24,58 @@ docker compose up --build
 ## API endpoints
 
 ### Authentication
+
 -   **POST /api/auth/register**
-Register a new user.
+
+    Register a new user.
+
 -   **POST /api/auth/login**
-Authenticate and receive a JWT token.
+    
+    Authenticate and receive a JWT token.
 
-### Entertainment Entity
+### Entertainment entity
+
 -   **GET /api/entertainment-entity**
-Get a paginated list of entities from an external API (requires `provider` and `type` query parameters).
--   **GET /api/entertainment-entity/search**
-Search for entities in an external API (requires `provider`, `type`, and `query` parameters).
--   **GET /api/entertainment-entity/{id}**
-Get detailed information about a specific entity from an external API (requires `provider` and `type` query parameters).
 
-### Entertainment List
+    Get a paginated list of entities from an external API (requires `provider` and `type` query parameters).
+
+-   **GET /api/entertainment-entity/search**
+
+    Search for entities in an external API (requires `provider`, `type`, and `query` parameters).
+
+-   **GET /api/entertainment-entity/{id}**
+
+    Get detailed information about a specific entity from an external API (requires `provider` and `type` query parameters).
+
+### Entertainment list
+
 -   **GET /api/entertainment-list**
-Get all entertainment lists for the authenticated user.
+
+    Get all entertainment lists for the authenticated user.
+
 -   **POST /api/entertainment-list**
-Create a new entertainment list. Requires a JSON body.
+
+    Create a new entertainment list. Requires a JSON body.
+
 -   **GET /api/entertainment-list/{id}**
-Get a specific list by ID, including its stored entities.
+    
+    Get a specific list by ID, including its stored entities.
+
 -   **PUT /api/entertainment-list/{id}**
-Update an existing entertainment list. Requires a JSON body.
+
+    Update an existing entertainment list. Requires a JSON body.
+
 -   **DELETE /api/entertainment-list/{id}**
-Delete an entertainment list.
+    
+    Delete an entertainment list.
+
 -   **POST /api/entertainment-list/{id}/entities/{entityId}**
-Add an entity to a specific list.
+    
+    Add an entity to a specific list.
+
 -   **DELETE /api/entertainment-list/{id}/entities/{entityId}**
-Remove an entity from a specific list.
+
+    Remove an entity from a specific list.
 
 ## Technologies used
 
@@ -67,4 +91,4 @@ Remove an entity from a specific list.
 
 ### General
 -   **Containerization:** Docker & Docker Compose
--   **Version Control:** Git
+-   **Version control:** Git
